@@ -1,52 +1,66 @@
 # ⚡️ AgileSpark
 
-> **"Igniting Agile AI Solutions, Accelerating Intelligent Futures."**
+> **"Gathering the sparks of AI to ignite agile implementation."**
 
 ---
 
-## 🚀 About Us
+## About
 
-**AgileSpark** is an open-source tech community dedicated to the exploration, engineering, and rapid deployment of **Agile AI**. 
+**AgileSpark** builds lightweight, plug-and-play AI building blocks for real delivery—not demos that stop at the notebook.
 
-In an era of relentless AI breakthroughs, technology evolves overnight. We position ourselves as the "Spark"—capturing the most cutting-edge, mainstream AI methodologies and transforming them into decoupled, modular, and enterprise-ready solutions. By leveraging Agile principles, we provide developers and businesses with **plug-and-play AI components and end-to-end blueprints**.
+We focus on three layers that show up again and again in production work:
 
-We believe that breakthrough AI tech shouldn't be locked away in labs; it should be as agile as a spark, instantly illuminating real-world applications.
+- **Agents** — classical patterns, LangGraph, and learning/classroom agents
+- **RAG** — embedding, recall, rerank, and end-to-end knowledge pipelines
+- **Harness & tooling** — DeepSeek Harness plugins, smart workbench UX, and shared conventions
 
----
-
-## 🛠️ Ecosystem & Core Repositories
-
-We build and maintain a suite of modular open-source tools designed to streamline the AI production lifecycle:
-
-| Repository | Type | Description |
-| :--- | :--- | :--- |
-| 🔗 **`agilespark-core`** | SDK / Base | The foundational SDK providing a unified, agile wrapper interface for mainstream LLMs and AI APIs. |
-| 🧩 **`agilespark-components`** | UI Kit | A production-ready full-stack UI component library tailored for modern AI UX (e.g., streaming text, Agent thought-chains, chat interfaces). |
-| 🎛️ **`agilespark-flow`** | Workflow / Engine | A lightweight AI Agent workflow orchestration engine supporting programmatic or low-code execution pipelines. |
-| 💡 **`agilespark-solutions`** | Showcases | Production-grade AI application blueprints and boilerplates for E-commerce, customer success, RAG knowledge bases, and more. |
+The goal is the same across every repo: cut boilerplate, keep dependencies isolated where it helps, and turn cutting-edge methods into something you can install, run, and extend.
 
 ---
 
-## 🌟 Why AgileSpark?
+## Repositories
 
-*   **⚡️ Agile & Lightweight:** Say goodbye to boilerplate code and bloated configurations. Our components are designed with a minimal footprint, allowing you to ship AI features with just a few lines of code.
-*   **🔥 Cutting-Edge Architecture:** We stay on the pulse of the global open-source community, standardizing and hardening bleeding-edge LLM, RAG, Agentic, and Multimodal frameworks into predictable software components.
-*   **🤝 Community-Driven:** Every great implementation starts as a single spark. We encourage developers to share their AI engineering practices, turning individual sparks into a collective wildfire of innovation.
+### Learning & practice
+
+| Repository | Focus |
+| :--- | :--- |
+| [`learning-rag`](https://github.com/Agile-Spark/learning-rag) | RAG learning workspace — embedding ops, recall (multi-query / hybrid / rerank), and enterprise knowledge pipelines (uv monorepo) |
+| [`awesome-agents`](https://github.com/Agile-Spark/awesome-agents) | Hands-on agent packages — ReAct, Plan-and-Solve, Reflection, LangGraph, RAG practice |
+| [`LearningAgent`](https://github.com/Agile-Spark/LearningAgent) | AI learning agent — personal hub + classroom flows with strict local deps |
+| [`agile-openmaic`](https://github.com/Agile-Spark/agile-openmaic) | Immersive multi-agent learning experience (OpenMAIC lineage) |
+
+### Products & platforms
+
+| Repository | Focus |
+| :--- | :--- |
+| [`memex-ai`](https://github.com/Agile-Spark/memex-ai) | Full-stack intelligent knowledge retrieval — FastAPI + React + LangChain / DeepSeek |
+
+### Harness & developer experience
+
+| Repository | Focus |
+| :--- | :--- |
+| [`deepseek-harness-plugins`](https://github.com/Agile-Spark/deepseek-harness-plugins) | DeepSeek Harness Web GUI plugins — app tabs, Obsidian-style knowledge base, content publishing, cloud ops |
+| [`smart-workbench`](https://github.com/Agile-Spark/smart-workbench) | Smart desktop workbench for DSH — workspace cards, digital avatar, library overlay |
 
 ---
 
-## 🤝 Join the Contribution
+## Why AgileSpark?
 
-AgileSpark thrives on the power of open source. Whether you are an AI researcher, a full-stack engineer, or a technical writer, your contribution is valuable!
+- **Agile & lightweight** — small surface area, clear entrypoints, fewer “framework tax” surprises
+- **Practice → product** — learning repos and production-shaped apps live side by side
+- **Shared conventions** — uv / lockfiles, agent skills, and UI standards where plugins meet humans
+- **Community sparks** — every useful pattern starts as one spark; we harden the ones that keep lighting up
 
-1. **🌟 Star Our Repos:** If our projects help you, give our main repositories a star to boost our visibility!
-2. **🐛 Report Issues:** Encountered a bug or have a feature request for an AI solution? Drop an issue anytime.
-3. **💻 Submit Pull Requests:** From fixing a typo to contributing a fully fledged AI pipeline, we welcome all PRs.
+---
 
-> Please refer to the `CONTRIBUTING.md` inside each individual repository for our coding standards and workflows.
+## Get involved
+
+1. **Star** the repos that help you — visibility fuels the next spark
+2. **Open an issue** for bugs, docs gaps, or feature ideas
+3. **Send a PR** — typo fixes through full pipelines are welcome; see each repo’s contribution notes
 
 ---
 
 <p align="center">
-  <b>🌟 Every brilliant AI implementation begins with a single spark of inspiration. Join AgileSpark and let's accelerate the intelligent future together! 🌟</b>
+  <b>Every strong AI implementation begins with a single spark.<br/>Join AgileSpark — let’s ship agile intelligence together.</b>
 </p>
