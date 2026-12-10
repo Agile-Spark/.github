@@ -26,7 +26,7 @@ The goal is the same across every repo: cut boilerplate, keep dependencies isola
 | :--- | :--- |
 | [`learning-rag`](https://github.com/Agile-Spark/learning-rag) | RAG learning workspace — embedding ops, recall (multi-query / hybrid / rerank), and enterprise knowledge pipelines (uv monorepo) |
 | [`awesome-agents`](https://github.com/Agile-Spark/awesome-agents) | Hands-on agent packages — ReAct, Plan-and-Solve, Reflection, LangGraph, RAG practice |
-| [`LearningAgent`](https://github.com/Agile-Spark/LearningAgent) | AI learning agent — personal hub + classroom flows with strict local deps |
+| [`learning-agent`](https://github.com/Agile-Spark/learning-agent) | AI learning agent — personal hub + classroom flows with strict local deps |
 | [`agile-openmaic`](https://github.com/Agile-Spark/agile-openmaic) | Immersive multi-agent learning experience (OpenMAIC lineage) |
 
 ### Products & platforms
