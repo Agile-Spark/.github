@@ -1,0 +1,48 @@
+name: 优化与技术任务
+description: 重构、性能、依赖升级、文档等
+title: "[优化] "
+labels: ["task"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 现状与问题
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 要做什么
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: 不做什么
+      placeholder: 例如：不改变任何对外行为
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准
+      description: 每行一条。性能类请写明指标和测量方法
+    validations:
+      required: true
+  - type: dropdown
+    id: ui
+    attributes:
+      label: 是否涉及界面
+      options: ["是", "否", "不确定"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: risk
+    attributes:
+      label: 涉及范围
+      description: 勾选任一项会按高风险处理
+      options:
+        - label: 数据结构变更或数据迁移
+        - label: 登录、权限或敏感数据
+        - label: 对外接口变更
+        - label: 部署、CI 或依赖基础设施
